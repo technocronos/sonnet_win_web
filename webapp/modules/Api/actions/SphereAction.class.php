@@ -72,6 +72,18 @@ class SphereAction extends ApiSphereBaseAction {
 
         $this->replaceStrings["bgm"]  = $bgm;
 
+        // フィールド定義JSONファイルを読み込む
+        $questId = $this->record['quest_id'];
+        $jsonPath = MO_BASE_DIR . "/resources/field/{$questId}.js";
+        $jsonContent = @file_get_contents($jsonPath);
+        if($jsonContent === false) {
+            // ファイルが存在しない場合は空文字列
+            $this->replaceStrings["jsonfile"] = "";
+        } else {
+            // ファイルの内容をそのまま渡す
+            $this->replaceStrings["jsonfile"] = $jsonContent;
+        }
+
         //$this->replaceStrings["result"] = "ok";
         //return $this->replaceStrings;
     }

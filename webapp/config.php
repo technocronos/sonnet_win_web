@@ -8,6 +8,12 @@
 $DATABASE_SPEC = array(
     'default' => array(
         'hostspec' => 'mariadb',
+        'database' => 'sonnet_win',
+        'username' => 'sonnet_mas',
+        'password' => 'HHil0OjGZTXv0JEh6IN5',
+    ),
+    'sonnet_1' => array(
+        'hostspec' => 'mariadb',
         'database' => 'sonnet_1',
         'username' => 'sonnet_mas',
         'password' => 'HHil0OjGZTXv0JEh6IN5',
@@ -36,7 +42,7 @@ define("COMPANY_NAME", "株式会社ﾃｸﾉｸﾛﾉｽ");
 define("SITE_NAME", "ｿﾈｯﾄ･ｵﾌﾞ･ｳｨｻﾞｰﾄﾞ(ﾃｽﾄ)");
 define("SITE_SHORT_NAME", "ｿﾈｯﾄ");
 define("SITE_DOMAIN", $_SERVER["HTTP_HOST"]);
-define("APP_WEB_ROOT", 'https://' . SITE_DOMAIN . "/");
+define("APP_WEB_ROOT", 'http://' . SITE_DOMAIN . "/");
 
 //リリース日時
 define('RELEASE_DATE', '2021-03-17 16:00:00');      // リリース日時

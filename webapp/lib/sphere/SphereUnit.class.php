@@ -336,6 +336,9 @@ class SphereUnit {
         );
         $result['Item'] = $this->getItemPageSpec($props['items']);
         $result['Eqp'] =  $this->getItemPageSpec($props['sequip']);
+        $result['act_brain'] = $props['act_brain'];
+        $result['code'] = $props['code'];
+        $result['player_owner'] = $props['player_owner'] ? 1 : 0;
 
         return $result;
     }
